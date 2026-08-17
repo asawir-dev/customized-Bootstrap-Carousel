@@ -1,14 +1,77 @@
+
+:root {
+    --primary-color: #4f46e5;
+    --secondary-color: #0f766e;
+    --font-family: "Segoe UI", Arial, sans-serif;
+    --border-radius: 12px;
+}
+
+
 body {
     background-color: #f5f5f5;
+    font-family: var(--font-family);
+    color: #222;
 }
 
 h1 {
-    color: #333;
+    color: var(--primary-color);
 }
+
+
+.navbar {
+    background-color: var(--primary-color) !important;
+}
+
+.navbar-brand,
+.nav-link {
+    font-family: var(--font-family);
+}
+
+
+.alert-success {
+    background-color: #e0f2f1;
+    color: var(--secondary-color);
+    border-color: var(--secondary-color);
+    border-radius: var(--border-radius);
+}
+
 
 .card {
     height: 100%;
+    border-radius: var(--border-radius);
 }
+
+.card-title {
+    color: var(--primary-color);
+}
+
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    border-radius: var(--border-radius);
+}
+
+.btn-success {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+    border-radius: var(--border-radius);
+}
+
+.btn-warning {
+    border-radius: var(--border-radius);
+}
+
+
+.modal-content {
+    border-radius: var(--border-radius);
+}
+
+.modal-header {
+    background-color: var(--primary-color);
+    color: white;
+}
+
 
 .carousel-box {
     height: 250px;
@@ -17,10 +80,30 @@ h1 {
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    border-radius: var(--border-radius);
 }
+
+.carousel-box.bg-primary {
+    background-color: var(--primary-color) !important;
+}
+
+.carousel-box.bg-success {
+    background-color: var(--secondary-color) !important;
+}
+
 
 form {
     background-color: white;
     padding: 25px;
-    border-radius: 8px;
+    border-radius: var(--border-radius);
 }
+
+.form-control {
+    border-radius: var(--border-radius);
+}
+
+.form-control:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.2rem rgba(79, 70, 229, 0.25);
+}
+
